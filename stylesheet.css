@@ -1,0 +1,379 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #f5eee7;
+    font-family: Arial, sans-serif;
+    color: #111;
+}
+.announcement{
+    background: #211c19;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+header{
+    background: #050505;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 6%;
+}
+.logo{
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: -4px;
+}
+nav{
+    display: flex;
+    gap: 35px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transform: 0.3s;
+}
+nav a:hover{
+    color: #c9a27c;
+}
+.account button{
+    padding: 10px 20px;
+    border: 1px solid #c9a27c;
+    border-radius: 25px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+.account button:hover{
+    background: 430px;
+    color: white;
+}
+.mac{
+    width: 200px;
+    height: 100px;
+    border-radius: 5px;
+}
+.photo{
+    width: 200px;
+    height: 350px;
+}
+.banner{
+    display: flex;
+    min-height: 430px;
+    background: #e8d2bf;
+}
+.banner-text{
+    display: block;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.banner-image{
+    width: 50%;
+}
+.banner-image img{
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+.banner-content {
+    width: 50%;
+    padding: 55px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.small-title{
+    letter-spacing: 10px;
+    font-size: 35px;
+    margin-top: 80px;
+    text-align: center;
+    align-content: center;
+}
+.banner-text h1 {
+    font-family: georgia,serif;
+    font-size: 50px;
+    margin-top: 50px;
+    text-align: center;
+    align-content: center;
+    
+}
+.banner-text h2 {
+    font-family: georgia,serif;
+    font-size: 50px;
+    margin-top: 50px;
+    text-align: center;
+   align-content: center;
+}
+.banner-text button {
+    background-color: white;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+.shop-btn{
+    background: black;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    margin-top: 30px;
+    width: 150px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.shop-btn:hover{
+    background: #a77d59;
+    color: white;
+}
+.body2{
+    background-color:  #e8d2bf;
+}
+.picture{
+     width: 100%;
+    height: 60%;
+    min-height: 350px;
+    object-fit: cover;   
+}
+.link{
+    color: #050505;
+    text-decoration: none;
+}
+.link:hover{
+    color: white;
+}
+.products{
+    text-align: center;
+    padding: 40px 30px;
+    background-color: #e8d2bf;
+}
+.products h1{
+    font-size: 35px;
+    letter-spacing: 3px;
+    color: black;
+}
+.products p{
+    color: #555;
+}
+.product-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+.product-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+.product-card h3{
+    font-size: 17px;
+}
+.product-card button{
+    background: black;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+.product-card button:hover{
+    background: #9b7770;
+}
+#lipgloss{
+    height: 280px;
+    background-color: #050505;
+}
+@media (max-width: 768px){
+    .product-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+.footer {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 35px 15px 20px;
+    font-family: Arial, sans-serif;
+}
+.mac-footer h2{
+    font-size: 38px;
+    letter-spacing: 5px;
+}
+.footer-tag{
+    color: #c9a77d;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin: 8px 0 25px;
+}
+.footer-link a{
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 13px;
+}
+.footer-link a:hover{
+    color: #c9a77d;
+}
+.mac-footer hr{
+    border-radius: 0;
+    border-top: 1px solid #66533e;
+    margin: 25px auto 15px;
+    width: 80%;
+}
+.social{
+    color: #c9a77d;
+    font-size: 12px;
+}
+.copyright{
+    color: #aaa;
+    font-size: 11px;
+    margin-top: 15px;
+}
+.logo{
+    text-align: left;
+}
+.hero{
+    display: flex;
+    background-color: black;
+    color: white;
+}
+.para{
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 50px;
+    justify-content: left;
+}
+.hero img{
+    width: 400px;
+    height: 430px;
+    justify-content: right;
+    box-shadow: 5px 5px 5px 5px rgb(26, 24, 24);
+}
+.body3{
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 0px;
+}
+.body4{
+    font-family: Arial, sans-serif;
+    background: #f8f5f8;
+}
+.contact{
+    padding: 60px 10%;
+    text-align: center;
+}
+.contact h1{
+    font-size: 40px;
+    letter-spacing: 5px;
+    color: #111;
+}
+.intro{
+    margin: 20px auto 40px;
+    max-width: 550px;
+    line-height: 1.7;
+    color: #555;
+}
+.contact-container{
+    display: flex;
+    gap: 50px;
+    text-align: left;
+    justify-content: center;
+}
+.details{
+    flex: 1;
+    padding: 30px;
+    background: 30px;
+    color: white;
+}
+.details h2{
+    margin-bottom: 25px;
+}
+.details p{
+    margin: 20px;
+}
+form{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+input, textarea{
+    padding: 15px;
+    border: 1px solid #ccc;
+    background: transparent;
+    font-size: 14px;
+
+}
+textarea{
+    height: 130px;
+}
+button{
+    padding: 15px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+button:hover{
+    background: #555;
+}
+.newsletter{
+    text-align: center;
+    padding: 70px 20px;
+}
+.newsletter .s-title{
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+.newsletter h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin: 20px 0;
+    color: #111;
+}
+.newsletter p{
+    color: #555;
+    line-height: 1.7;
+}
+.subscribe{
+    margin-top: 30px;
+    text-align: center;
+    display: grid;
+    gap: 10px;
+    justify-content: center;
+}
+.subscribe input{
+    padding: 15px;
+    width: 280px;
+    border: 1px solid #333;
+    background: transparent;
+}
+.subscribebutton{
+    padding: 15px 25px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-bottom: auto;
+}
+.subscribebutton:hover{
+    background: #555;
+}
+@media(max-width: 500px){
+    .footer-link a{
+        display: inline-block;
+        margin: 8px;
+    }
+}

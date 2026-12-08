@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.minha{
+    background-color: black;
+    width: 100%;
+    height: 100px;
+}
+.para{
+    color: white;
+    padding: 10px;
+}
+#hy{
+    background-color: yellow;
+    text-align: center;
+}
+#hy:hover{
+    background-color: green;
+    color: white;
+}
+#hee{
+    width: 20%;
+    height: 250px;
+    display: flex;
+    justify-self: center;
+    align-self: center;
+    border: 1px solid black;
+    margin-top: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
