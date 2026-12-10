@@ -50,9 +50,12 @@ nav a:hover{
         display: flex;
     flex-direction: row;
     justify-content: center;
-    align-items: center;
+        width: 100%;
+    max-width: 100px;
+    height: 42px;
+    margin: auto;
+    align-items: stretch;
     gap: 10px;
-    margin-left: auto;
 
 }
 .account button{
@@ -66,10 +69,13 @@ nav a:hover{
     color: white;
     cursor: pointer;
 }
-@media(max-width: 600px){
+@media(max-width: 400px){
     .account{
         flex-direction: column;
         align-items: center;
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
         gap: 10px;
     }
     .account button{
